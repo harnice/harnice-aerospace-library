@@ -8,13 +8,13 @@ loop library_utils.pull()s every cable that has lib_repo set.
     sys.path.append("/absolute/path/to/M22759")
     import M22759
 
-    for instance in instances_list.read():
+    for instance in instances.read():
         if instance.get("item_type") != "harness_cable":
             continue
         spec = instance.get("wire_spec") or instance.get("component_wire") or ""
         if "22759" not in spec.upper():
             continue
-        instances_list.modify(
+        instances.modify(
             instance.get("instance_name"),
             {
                 "mpn": M22759.choose_part(
