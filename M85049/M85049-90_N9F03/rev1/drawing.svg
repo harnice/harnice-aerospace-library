@@ -33,13 +33,4 @@
 </g>
 <g id="M85049-90_N9F03-drawing-contents-end">
 </g>
-  <g id="output csys locations">
-    <g id="connector">
-      <circle cx="102.43" cy="-132.00" r="4" fill="black"/>
-      <line x1="102.43" y1="-132.00" x2="102.43" y2="-156.00" stroke="red" stroke-width="2"/>
-      <polygon points="102.43,-156.00 99.43,-150.00 105.43,-150.00" fill="red"/>
-      <line x1="102.43" y1="-132.00" x2="78.43" y2="-132.00" stroke="green" stroke-width="2"/>
-      <polygon points="78.43,-132.00 84.43,-129.00 84.43,-135.00" fill="green"/>
-    </g>
-  </g>
 </svg>
