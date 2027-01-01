@@ -13,3 +13,7 @@ python check.py                    # CI merge gate
 ```
 
 `check.py` runs `generate_all_in_repo.py` and fails if git sees a diff against the tree being merged. That CI job is disabled because a full library generate is too slow.
+
+## License
+
+This library is under the MIT License. You may use, change, and share anything in it. See `LICENSE`.
